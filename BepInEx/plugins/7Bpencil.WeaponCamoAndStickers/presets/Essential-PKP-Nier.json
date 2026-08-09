@@ -1,32 +1,38 @@
 [
   {
-    "Texture": "camos/EFT Arena/Spray_Stripes_1_pattern",
+    "SchemaVersion": 9,
+    "SaveTime": 1786279615608,
+    "Name": "",
+    "Texture": "camos/EFT Arena/Spray_Stripes_1_pattern.png",
     "TextureUV": {
-      "x": 0.0,
-      "y": 0.0,
+      "x": 0.02005162,
+      "y": 0.00657326076,
       "z": 9.374368,
       "w": 1.0
     },
+    "TextureAngle": -6.45913458,
     "ColorHSVA": {
       "x": 0.0,
       "y": 0.0,
       "z": 1.0,
       "w": 1.0
     },
-    "Mask": "masks/7Bpencil/d5688321ca12f437dac4053f8cdb81b4",
+    "Mask": "masks/7Bpencil/d5688321ca12f437dac4053f8cdb81b4.png",
     "MaskUV": {
       "x": 0.0,
       "y": 0.0,
       "z": 1.0,
       "w": 1.0
     },
+    "MaskAngle": 0.0,
+    "Bone": "",
     "LocalPosition": {
       "x": -0.04,
       "y": -0.479,
       "z": 0.0
     },
     "LocalEulerAngles": {
-      "x": 6.36682749,
+      "x": 360.0,
       "y": 0.0,
       "z": 90.0
     },
@@ -35,67 +41,39 @@
       "y": 0.04,
       "z": 0.386546642
     },
-    "MaxAngle": 0.5
+    "MaxAngle": 0.5,
+    "IsVisible": true,
+    "MirrorMode": "Enabled",
+    "PaintMode": "Paint",
+    "StencilType": 2
   },
   {
-    "Texture": "camos/EFT Arena/Spray_Stripes_1_pattern",
-    "TextureUV": {
-      "x": 0.0,
-      "y": 0.0,
-      "z": 9.374368,
-      "w": 1.0
-    },
-    "ColorHSVA": {
-      "x": 0.0,
-      "y": 0.0,
-      "z": 1.0,
-      "w": 1.0
-    },
-    "Mask": "masks/7Bpencil/d5688321ca12f437dac4053f8cdb81b4",
-    "MaskUV": {
-      "x": 0.0,
-      "y": 0.0,
-      "z": 1.0,
-      "w": 1.0
-    },
-    "LocalPosition": {
-      "x": 0.04,
-      "y": -0.479,
-      "z": 0.0
-    },
-    "LocalEulerAngles": {
-      "x": 6.36682749,
-      "y": 0.0,
-      "z": -90.0
-    },
-    "LocalScale": {
-      "x": 1.119316,
-      "y": 0.04,
-      "z": 0.386546642
-    },
-    "MaxAngle": 0.5
-  },
-  {
-    "Texture": "stickers/7Bpencil/nier/05d8e990f916714491abd783ef027b4b",
+    "SchemaVersion": 9,
+    "SaveTime": 1786279615608,
+    "Name": "",
+    "Texture": "stickers/7Bpencil/nier/05d8e990f916714491abd783ef027b4b.png",
     "TextureUV": {
       "x": 0.0,
       "y": 0.0,
       "z": 1.0,
       "w": 1.0
     },
+    "TextureAngle": 0.0,
     "ColorHSVA": {
       "x": 0.0,
       "y": 0.0,
       "z": 1.0,
       "w": 1.0
     },
-    "Mask": "builtin/masks/default",
+    "Mask": "builtin/masks/default.png",
     "MaskUV": {
       "x": 0.0,
       "y": 0.0,
       "z": 1.0,
       "w": 1.0
     },
+    "MaskAngle": 0.0,
+    "Bone": "",
     "LocalPosition": {
       "x": -0.06940456,
       "y": -0.460669339,
@@ -111,29 +89,39 @@
       "y": 0.04,
       "z": 0.1574664
     },
-    "MaxAngle": 0.5
+    "MaxAngle": 0.5,
+    "IsVisible": true,
+    "MirrorMode": "Disabled",
+    "PaintMode": "Paint",
+    "StencilType": 2
   },
   {
-    "Texture": "stickers/7Bpencil/eft/killa",
+    "SchemaVersion": 9,
+    "SaveTime": 1786279615608,
+    "Name": "",
+    "Texture": "stickers/7Bpencil/eft/killa.png",
     "TextureUV": {
       "x": 0.0,
       "y": 0.0,
       "z": 1.0,
       "w": 1.0
     },
+    "TextureAngle": 0.0,
     "ColorHSVA": {
       "x": 0.0,
       "y": 0.0,
       "z": 1.0,
       "w": 1.0
     },
-    "Mask": "builtin/masks/default",
+    "Mask": "builtin/masks/default.png",
     "MaskUV": {
       "x": 0.0,
       "y": 0.0,
       "z": 1.0,
       "w": 1.0
     },
+    "MaskAngle": 0.0,
+    "Bone": "",
     "LocalPosition": {
       "x": 0.0524594449,
       "y": -0.561544538,
@@ -149,6 +137,10 @@
       "y": 0.04,
       "z": 0.127241671
     },
-    "MaxAngle": 0.5
+    "MaxAngle": 0.5,
+    "IsVisible": true,
+    "MirrorMode": "Disabled",
+    "PaintMode": "Paint",
+    "StencilType": 2
   }
 ]

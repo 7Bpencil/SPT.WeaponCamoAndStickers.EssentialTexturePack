@@ -1,25 +1,31 @@
 [
   {
-    "Texture": "camos/7Bpencil/red-digital",
+    "SchemaVersion": 9,
+    "SaveTime": 1786279615556,
+    "Name": "",
+    "Texture": "camos/7Bpencil/red-digital.png",
     "TextureUV": {
-      "x": 0.0,
-      "y": 0.0,
+      "x": 0.317762733,
+      "y": 0.167948633,
       "z": 2.74367571,
       "w": 1.50579119
     },
+    "TextureAngle": 0.0,
     "ColorHSVA": {
       "x": 0.0,
       "y": 0.0,
       "z": 1.0,
       "w": 0.495
     },
-    "Mask": "masks/7Bpencil/wetraix",
+    "Mask": "masks/7Bpencil/wetraix.png",
     "MaskUV": {
-      "x": 0.0,
-      "y": 0.0,
+      "x": 0.2737056,
+      "y": 0.2737056,
       "z": 2.20951128,
       "w": 2.20951128
     },
+    "MaskAngle": 0.0,
+    "Bone": "",
     "LocalPosition": {
       "x": -0.0400001,
       "y": -0.567532957,
@@ -35,44 +41,10 @@
       "y": 0.04,
       "z": 0.2749881
     },
-    "MaxAngle": 0.5
-  },
-  {
-    "Texture": "camos/7Bpencil/red-digital",
-    "TextureUV": {
-      "x": 0.0,
-      "y": 0.0,
-      "z": 2.74367571,
-      "w": 1.50579119
-    },
-    "ColorHSVA": {
-      "x": 0.0,
-      "y": 0.0,
-      "z": 1.0,
-      "w": 0.495
-    },
-    "Mask": "masks/7Bpencil/wetraix",
-    "MaskUV": {
-      "x": 0.0,
-      "y": 0.0,
-      "z": 2.20951128,
-      "w": 2.20951128
-    },
-    "LocalPosition": {
-      "x": 0.0400001,
-      "y": -0.567532957,
-      "z": -0.0578442253
-    },
-    "LocalEulerAngles": {
-      "x": 0.0,
-      "y": 0.0,
-      "z": -90.0
-    },
-    "LocalScale": {
-      "x": 0.501051,
-      "y": 0.04,
-      "z": 0.2749881
-    },
-    "MaxAngle": 0.5
+    "MaxAngle": 0.5,
+    "IsVisible": true,
+    "MirrorMode": "Enabled",
+    "PaintMode": "Paint",
+    "StencilType": 2
   }
 ]

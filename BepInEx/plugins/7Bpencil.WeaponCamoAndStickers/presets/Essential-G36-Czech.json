@@ -1,25 +1,31 @@
 [
   {
-    "Texture": "camos/Norvinsk Night Stalker/Czechv95leaf_800x800",
+    "SchemaVersion": 9,
+    "SaveTime": 1786279615554,
+    "Name": "",
+    "Texture": "camos/Norvinsk Night Stalker/Czechv95leaf_800x800.png",
     "TextureUV": {
-      "x": 0.0,
-      "y": 0.0,
+      "x": 0.306196928,
+      "y": 0.0809524953,
       "z": 2.57993865,
       "w": 1.19318211
     },
+    "TextureAngle": 0.0,
     "ColorHSVA": {
       "x": 0.0,
       "y": 0.0,
       "z": 1.0,
       "w": 0.844999969
     },
-    "Mask": "masks/7Bpencil/wetraix",
+    "Mask": "masks/7Bpencil/wetraix.png",
     "MaskUV": {
-      "x": 0.0,
-      "y": 0.0,
+      "x": -0.07304114,
+      "y": 0.135075241,
       "z": 0.8725377,
       "w": 1.37014544
     },
+    "MaskAngle": 0.0,
+    "Bone": "",
     "LocalPosition": {
       "x": -0.0260057412,
       "y": -0.44193396,
@@ -35,44 +41,10 @@
       "y": 0.06659818,
       "z": 0.385575473
     },
-    "MaxAngle": 0.5
-  },
-  {
-    "Texture": "camos/Norvinsk Night Stalker/Czechv95leaf_800x800",
-    "TextureUV": {
-      "x": 0.0,
-      "y": 0.0,
-      "z": 2.57993865,
-      "w": 1.19318211
-    },
-    "ColorHSVA": {
-      "x": 0.0,
-      "y": 0.0,
-      "z": 1.0,
-      "w": 0.844999969
-    },
-    "Mask": "masks/7Bpencil/wetraix",
-    "MaskUV": {
-      "x": 0.0,
-      "y": 0.0,
-      "z": 0.8725377,
-      "w": 1.37014544
-    },
-    "LocalPosition": {
-      "x": 0.0260057412,
-      "y": -0.44193396,
-      "z": -0.0213282313
-    },
-    "LocalEulerAngles": {
-      "x": 0.0,
-      "y": 0.0,
-      "z": -90.0
-    },
-    "LocalScale": {
-      "x": 0.8337043,
-      "y": 0.026,
-      "z": 0.385575473
-    },
-    "MaxAngle": 0.5
+    "MaxAngle": 0.5,
+    "IsVisible": true,
+    "MirrorMode": "Enabled",
+    "PaintMode": "Paint",
+    "StencilType": 2
   }
 ]

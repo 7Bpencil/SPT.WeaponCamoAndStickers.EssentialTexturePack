@@ -1,25 +1,31 @@
 [
   {
-    "Texture": "builtin/camos/default",
+    "SchemaVersion": 9,
+    "SaveTime": 1786279615611,
+    "Name": "",
+    "Texture": "builtin/camos/default.png",
     "TextureUV": {
-      "x": 0.0,
-      "y": 0.0,
+      "x": 0.476978749,
+      "y": 0.476978749,
       "z": 21.7190552,
       "w": 21.7190552
     },
+    "TextureAngle": 0.0,
     "ColorHSVA": {
       "x": 0.841067433,
       "y": 0.8066476,
       "z": 1.0,
       "w": 1.0
     },
-    "Mask": "masks/7Bpencil/7287cec2bec15fdae3eed86e90dcc4fa",
+    "Mask": "masks/7Bpencil/7287cec2bec15fdae3eed86e90dcc4fa.png",
     "MaskUV": {
-      "x": 0.0,
-      "y": 0.0,
+      "x": 0.4071303,
+      "y": 0.4048973,
       "z": 5.38388729,
       "w": 5.25747442
     },
+    "MaskAngle": 0.0,
+    "Bone": "",
     "LocalPosition": {
       "x": -0.04,
       "y": -0.4378,
@@ -35,67 +41,39 @@
       "y": 0.04,
       "z": 0.9549343
     },
-    "MaxAngle": 0.139999986
+    "MaxAngle": 0.139999986,
+    "IsVisible": true,
+    "MirrorMode": "EnabledNoFlip",
+    "PaintMode": "Paint",
+    "StencilType": 2
   },
   {
-    "Texture": "builtin/camos/default",
-    "TextureUV": {
-      "x": 0.0,
-      "y": 0.0,
-      "z": 21.7190552,
-      "w": 21.7190552
-    },
-    "ColorHSVA": {
-      "x": 0.841067433,
-      "y": 0.8066476,
-      "z": 1.0,
-      "w": 1.0
-    },
-    "Mask": "masks/7Bpencil/7287cec2bec15fdae3eed86e90dcc4fa",
-    "MaskUV": {
-      "x": 0.0,
-      "y": 0.0,
-      "z": 5.38388729,
-      "w": 5.25747442
-    },
-    "LocalPosition": {
-      "x": 0.04,
-      "y": -0.4378,
-      "z": 0.0
-    },
-    "LocalEulerAngles": {
-      "x": 0.0,
-      "y": 0.0,
-      "z": -90.0
-    },
-    "LocalScale": {
-      "x": 1.28066027,
-      "y": 0.04,
-      "z": 0.9549343
-    },
-    "MaxAngle": 0.139999986
-  },
-  {
-    "Texture": "stickers/7Bpencil/boy-kisser/looking",
+    "SchemaVersion": 9,
+    "SaveTime": 1786279615611,
+    "Name": "",
+    "Texture": "stickers/7Bpencil/boy-kisser/looking.png",
     "TextureUV": {
       "x": 0.0,
       "y": 0.0,
       "z": 1.0,
       "w": 1.0
     },
+    "TextureAngle": 0.0,
     "ColorHSVA": {
       "x": 0.0,
       "y": 0.0,
       "z": 1.0,
       "w": 1.0
     },
-    "Mask": "builtin/masks/default",
+    "Mask": "builtin/masks/default.png",
     "MaskUV": {
       "x": 0.0,
       "y": 0.0,
       "z": 1.0,
       "w": 1.0
     },
+    "MaskAngle": 0.0,
+    "Bone": "",
     "LocalPosition": {
       "x": -0.0399868675,
       "y": -0.3835497,
@@ -111,29 +89,39 @@
       "y": 0.04,
       "z": 0.112295747
     },
-    "MaxAngle": 0.5
+    "MaxAngle": 0.5,
+    "IsVisible": true,
+    "MirrorMode": "Disabled",
+    "PaintMode": "Paint",
+    "StencilType": 2
   },
   {
-    "Texture": "stickers/7Bpencil/boy-kisser/meowing",
+    "SchemaVersion": 9,
+    "SaveTime": 1786279615611,
+    "Name": "",
+    "Texture": "stickers/7Bpencil/boy-kisser/meowing.png",
     "TextureUV": {
       "x": 0.0,
       "y": 0.0,
       "z": 1.0,
       "w": 1.0
     },
+    "TextureAngle": 0.0,
     "ColorHSVA": {
       "x": 0.9725169,
       "y": 1.0,
       "z": 1.0,
       "w": 1.0
     },
-    "Mask": "builtin/masks/default",
+    "Mask": "builtin/masks/default.png",
     "MaskUV": {
       "x": 0.0,
       "y": 0.0,
       "z": 1.0,
       "w": 1.0
     },
+    "MaskAngle": 0.0,
+    "Bone": "",
     "LocalPosition": {
       "x": -0.0399838276,
       "y": -0.384704381,
@@ -149,29 +137,39 @@
       "y": 0.04,
       "z": 0.114305012
     },
-    "MaxAngle": 0.5
+    "MaxAngle": 0.5,
+    "IsVisible": true,
+    "MirrorMode": "Disabled",
+    "PaintMode": "Paint",
+    "StencilType": 2
   },
   {
-    "Texture": "stickers/7Bpencil/boy-kisser/meowing",
+    "SchemaVersion": 9,
+    "SaveTime": 1786279615611,
+    "Name": "",
+    "Texture": "stickers/7Bpencil/boy-kisser/meowing.png",
     "TextureUV": {
       "x": 0.0,
       "y": 0.0,
       "z": 1.0,
       "w": 1.0
     },
+    "TextureAngle": 0.0,
     "ColorHSVA": {
       "x": 0.608387232,
       "y": 0.858075,
       "z": 1.0,
       "w": 1.0
     },
-    "Mask": "builtin/masks/default",
+    "Mask": "builtin/masks/default.png",
     "MaskUV": {
       "x": 0.0,
       "y": 0.0,
       "z": 1.0,
       "w": 1.0
     },
+    "MaskAngle": 0.0,
+    "Bone": "",
     "LocalPosition": {
       "x": -0.03998586,
       "y": -0.29260534,
@@ -187,29 +185,39 @@
       "y": 0.04,
       "z": 0.114305012
     },
-    "MaxAngle": 0.5
+    "MaxAngle": 0.5,
+    "IsVisible": true,
+    "MirrorMode": "Disabled",
+    "PaintMode": "Paint",
+    "StencilType": 2
   },
   {
-    "Texture": "stickers/7Bpencil/boy-kisser/meowing",
+    "SchemaVersion": 9,
+    "SaveTime": 1786279615611,
+    "Name": "",
+    "Texture": "stickers/7Bpencil/boy-kisser/meowing.png",
     "TextureUV": {
       "x": 0.0,
       "y": 0.0,
       "z": 1.0,
       "w": 1.0
     },
+    "TextureAngle": 0.0,
     "ColorHSVA": {
       "x": 0.3293323,
       "y": 1.0,
       "z": 1.0,
       "w": 1.0
     },
-    "Mask": "builtin/masks/default",
+    "Mask": "builtin/masks/default.png",
     "MaskUV": {
       "x": 0.0,
       "y": 0.0,
       "z": 1.0,
       "w": 1.0
     },
+    "MaskAngle": 0.0,
+    "Bone": "",
     "LocalPosition": {
       "x": -0.0399886221,
       "y": -0.217865378,
@@ -225,29 +233,39 @@
       "y": 0.04,
       "z": 0.114305012
     },
-    "MaxAngle": 0.5
+    "MaxAngle": 0.5,
+    "IsVisible": true,
+    "MirrorMode": "Disabled",
+    "PaintMode": "Paint",
+    "StencilType": 2
   },
   {
-    "Texture": "stickers/7Bpencil/boy-kisser/from-the-back",
+    "SchemaVersion": 9,
+    "SaveTime": 1786279615611,
+    "Name": "",
+    "Texture": "stickers/7Bpencil/boy-kisser/from-the-back.png",
     "TextureUV": {
       "x": 0.0,
       "y": 0.0,
       "z": 1.0,
       "w": 1.0
     },
+    "TextureAngle": 0.0,
     "ColorHSVA": {
       "x": 0.0,
       "y": 0.0,
       "z": 1.0,
       "w": 1.0
     },
-    "Mask": "builtin/masks/default",
+    "Mask": "builtin/masks/default.png",
     "MaskUV": {
       "x": 0.0,
       "y": 0.0,
       "z": 1.0,
       "w": 1.0
     },
+    "MaskAngle": 0.0,
+    "Bone": "",
     "LocalPosition": {
       "x": -0.0400294848,
       "y": -0.129387438,
@@ -263,29 +281,39 @@
       "y": 0.04,
       "z": 0.0953184739
     },
-    "MaxAngle": 0.5
+    "MaxAngle": 0.5,
+    "IsVisible": true,
+    "MirrorMode": "Disabled",
+    "PaintMode": "Paint",
+    "StencilType": 2
   },
   {
-    "Texture": "stickers/7Bpencil/boy-kisser/looking",
+    "SchemaVersion": 9,
+    "SaveTime": 1786279615611,
+    "Name": "",
+    "Texture": "stickers/7Bpencil/boy-kisser/looking.png",
     "TextureUV": {
       "x": 0.0,
       "y": 0.0,
       "z": 1.0,
       "w": 1.0
     },
+    "TextureAngle": 0.0,
     "ColorHSVA": {
       "x": 0.0,
       "y": 0.0,
       "z": 1.0,
       "w": 1.0
     },
-    "Mask": "builtin/masks/default",
+    "Mask": "builtin/masks/default.png",
     "MaskUV": {
       "x": 0.0,
       "y": 0.0,
       "z": 1.0,
       "w": 1.0
     },
+    "MaskAngle": 0.0,
+    "Bone": "",
     "LocalPosition": {
       "x": -9.82044241E-08,
       "y": -0.251541227,
@@ -301,29 +329,39 @@
       "y": 0.04,
       "z": 0.0574317276
     },
-    "MaxAngle": 0.5
+    "MaxAngle": 0.5,
+    "IsVisible": true,
+    "MirrorMode": "Disabled",
+    "PaintMode": "Paint",
+    "StencilType": 2
   },
   {
-    "Texture": "stickers/7Bpencil/boy-kisser/looking",
+    "SchemaVersion": 9,
+    "SaveTime": 1786279615611,
+    "Name": "",
+    "Texture": "stickers/7Bpencil/boy-kisser/looking.png",
     "TextureUV": {
-      "x": 0.0,
-      "y": 0.0,
+      "x": 0.475263476,
+      "y": 0.475263476,
       "z": 20.213026,
       "w": 20.213026
     },
+    "TextureAngle": 0.0,
     "ColorHSVA": {
       "x": 0.0,
       "y": 0.0,
       "z": 1.0,
       "w": 1.0
     },
-    "Mask": "builtin/masks/default",
+    "Mask": "builtin/masks/default.png",
     "MaskUV": {
       "x": 0.0,
       "y": 0.0,
       "z": 1.0,
       "w": 1.0
     },
+    "MaskAngle": 0.0,
+    "Bone": "",
     "LocalPosition": {
       "x": 0.04,
       "y": -0.4378,
@@ -339,6 +377,10 @@
       "y": 0.04,
       "z": 1.20649278
     },
-    "MaxAngle": 0.5
+    "MaxAngle": 0.5,
+    "IsVisible": true,
+    "MirrorMode": "Disabled",
+    "PaintMode": "Paint",
+    "StencilType": 2
   }
 ]
